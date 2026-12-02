@@ -51,7 +51,7 @@ export class SamlStrategyFactoryProvider implements Provider<SamlStrategyFactory
         cb(err);
       }
     };
-    if (options && options.passReqToCallback === true) {
+    if (options?.passReqToCallback === true) {
       strategy = new Strategy(
         options,
         // eslint-disable-next-line @typescript-eslint/no-misused-promises
