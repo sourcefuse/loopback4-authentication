@@ -88,13 +88,13 @@ export class AzureADAuthStrategyFactoryProvider implements Provider<AzureADAuthS
     verifierPassed?: VerifyFunction.AzureADAuthFn,
   ): OIDCStrategy {
     const verifyFn = verifierPassed ?? this.verifierAzureADAuth;
-    if (options && options.passReqToCallback === true) {
+    if (options?.passReqToCallback === true) {
       return new OIDCStrategy(
         options,
         // eslint-disable-next-line @typescript-eslint/no-misused-promises
         this.createCallbackWithReq(verifyFn),
       );
-    } else if (options && options.passReqToCallback === false) {
+    } else if (options?.passReqToCallback === false) {
       return new OIDCStrategy(
         options,
         // eslint-disable-next-line @typescript-eslint/no-misused-promises

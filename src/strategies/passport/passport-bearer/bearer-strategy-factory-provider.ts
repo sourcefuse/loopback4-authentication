@@ -88,13 +88,11 @@ export class BearerStrategyFactoryProvider implements Provider<BearerStrategyFac
     if (options?.passReqToCallback) {
       return new PassportBearer.Strategy(
         options,
-        // eslint-disable-next-line @typescript-eslint/no-misused-promises
         this.getBearerStrategyVerifierWithRequest(verifyFn),
       );
     } else if (!!options && !isEmpty(options)) {
       return new PassportBearer.Strategy(
         options,
-        // eslint-disable-next-line @typescript-eslint/no-misused-promises
         this.getBearerStrategyVerifierWithoutRequest(verifyFn),
       );
     } else {
