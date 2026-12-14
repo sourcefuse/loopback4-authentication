@@ -1,3 +1,115 @@
+## Release [v14.0.2](https://github.com/sourcefuse/loopback4-authentication/compare/v14.0.1..v14.0.2) December 14, 2026
+Welcome to the December 14, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-authentication/issues/) :- [chore(deps): compile with typescript 7 and support node 26 ](https://github.com/sourcefuse/loopback4-authentication/commit/45ce19a5a393975caa144ffa447af01e022ea48e) was commited on December 3, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - move dev tooling to @loopback/build 13, eslint-config 17, testlab 9,
+      
+      - @types/node 22 and typescript-eslint ~8.72.2. lb-tsc compiles with typescript 7
+      
+      - (@typescript/native) and typescript is aliased to the typescript 6 api for
+      
+      - eslint.
+      
+      - add node 26 to engines and the ci matrix. runtime stays on loopback 7.
+      
+      - use optional chaining for passReqToCallback in the saml and azure ad providers
+      
+      - and drop two unused no-misused-promises disable comments in the bearer
+      
+      - provider. no behaviour change.
+      
+      - GH-292
+      
+      - BREAKING CHANGE: Yes
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-authentication/issues/Refs 290) :- [chore(deps): bump undici to 6.29.1 to fix high advisories ](https://github.com/sourcefuse/loopback4-authentication/commit/93d1977da08161e53968a6ce162dcb0f0f96e59e) was commited on November 25, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - - Bump the root undici override from 6.28.1 to 6.29.1 in package.json
+      
+      -  (CVE-2026-109383, CVE-2026-109869, CVE-2026-87018).
+      
+      - - Apply the npm audit fix lockfile patch updates: 20 version changes, no
+      
+      -  downgrades. Includes node-forge 1.4.0 to 1.4.3 and undici 6.29.0 to 6.29.1
+      
+      -  under node-gyp.
+      
+      - Refs GH-290
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-authentication/issues/287) :- [fix(strategies): return 404 for unbound or unknown strategies ](https://github.com/sourcefuse/loopback4-authentication/commit/3ac544cdf8a33396a82602100906263a099b3691) was commited on October 26, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - * fix(strategies): return 404 for unbound or unknown strategies
+      
+      - - An unbound strategy factory or an unknown strategy name now rejects
+      
+      -  with HttpErrors.NotFound instead of a plain Error, so the client gets a
+      
+      -  404, not a 500.
+      
+      - - The body is a general message. The binding key no longer shows up in it.
+      
+      - - Add AuthErrorKeys.StrategyNotAvailable for the message.
+      
+      - - Add an integration test for an unbound Apple provider and an unknown
+      
+      -  strategy name.
+      
+      - GH-287
+      
+      - * fix(strategies): drop unneeded async from strategy factory methods
+      
+      - Remove `async` from the process*Factory methods in AuthStrategyProvider. None
+      
+      - of them awaits anything, so SonarCloud flagged them (S7503). They return the
+      
+      - strategy directly now. value() is still async, so an unbound factory or an
+      
+      - unknown strategy name still rejects with the 404.
+      
+      - GH-287
+      
+      - * chore(deps): fix high and critical advisories in the lockfile
+      
+      - Run npm audit fix to update brace-expansion, fast-uri, handlebars, js-yaml,
+      
+      - msgpack5 and proxy-addr, and move the undici override from 6.28.0 to 6.28.1. A
+      
+      - trivy scan for HIGH and CRITICAL findings is clean afterwards.
+      
+      - GH-287
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-authentication/issues/285) :- [fix(ci-cd): bump github actions to node 24 runtimes ](https://github.com/sourcefuse/loopback4-authentication/commit/44812c20b0d883248bb334a20cbd42abbf894fd3) was commited on August 19, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - Clears the &#34;Node.js 20 is deprecated&#34; GitHub Actions annotation by moving every
+      
+      - first-party action to a major that declares using: node24.
+      
+      - - bump actions/checkout from v4 to v5 in main.yaml, release.yaml,
+      
+      -  sync-docs.yaml and trivy.yaml
+      
+      - - bump actions/setup-node from v4 to v5 in main.yaml and release.yaml
+      
+      - - bump node-version from &#39;22&#39; to &#39;24&#39; in release.yaml
+      
+      - - drop the stale &#34;UPDATED to v4&#34; comment on the release.yaml setup-node step
+      
+      - - keep the main.yaml test matrix at [22, 24]; it already covers Node 24 and
+      
+      -  dropping 22 would reduce coverage
+      
+      - - leave the SHA-pinned aquasecurity/trivy-action step untouched
+      
+      - GH-285
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v14.0.1](https://github.com/sourcefuse/loopback4-authentication/compare/v14.0.0..v14.0.1) August 11, 2026
 Welcome to the August 11, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
 
