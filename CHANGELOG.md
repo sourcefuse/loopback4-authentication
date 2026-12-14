@@ -1,3 +1,9 @@
+## Release [v15.0.0](https://github.com/sourcefuse/loopback4-authentication/compare/v14.0.2..v15.0.0) December 14, 2026
+Welcome to the December 14, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
+
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v14.0.2](https://github.com/sourcefuse/loopback4-authentication/compare/v14.0.1..v14.0.2) December 14, 2026
 Welcome to the December 14, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
 
