@@ -1,3 +1,24 @@
+## Release [v15.1.0](https://github.com/sourcefuse/loopback4-authentication/compare/v15.0.0..v15.1.0) December 22, 2026
+Welcome to the December 22, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-authentication/issues/295) :- [feat(deps): move to loopback 8 ](https://github.com/sourcefuse/loopback4-authentication/commit/cb1912da8880285e66c0f69f7e3c630b4cc7bd07) was commited on December 21, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - bump @loopback/core to ^8.0.0, @loopback/context, @loopback/boot and
+      
+      - @loopback/metadata to ^9.0.0 and @loopback/rest to ^16.0.0, including the boot
+      
+      - and rest peer dependencies. add dev-tree overrides for @loopback/core and
+      
+      - @loopback/repository because loopback 8 packages still declare loopback 7
+      
+      - peers.
+      
+      - GH-295
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v15.0.0](https://github.com/sourcefuse/loopback4-authentication/compare/v14.0.2..v15.0.0) December 14, 2026
 Welcome to the December 14, 2026 release of loopback4-authentication. There are many updates in this version that we hope you will like, the key highlights include:
 
